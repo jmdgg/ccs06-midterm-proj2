@@ -14,7 +14,7 @@ include 'header.php';
   <div class="page-header">
     <div>
       <h1>Products</h1>
-      <p>Manage your restaurant's product catalogue</p>
+      <p>Manage patatas corner products</p>
     </div>
     <a href="products_add.php" class="btn btn-primary"><i class="fa-solid fa-plus"></i> Add New Product</a>
   </div>
@@ -49,8 +49,7 @@ include 'header.php';
               ?>
                 <img src="<?php echo htmlspecialchars($src); ?>"
                      alt="<?php echo htmlspecialchars($row["name"]); ?>"
-                     style="width:100px; height:100px; object-fit:cover; border-radius:8px; border:1px solid var(--border);"
-                     onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'">
+                     style="width:100px; height:100px; object-fit:cover; border-radius:8px; border:1px solid var(--border);"  >
                 <span style="color:#e8a020;font-size:0.75rem;display:none">⚠ Not found</span>
               <?php else: ?>
                 <span style="color:var(--muted);font-size:0.82rem">No image</span>

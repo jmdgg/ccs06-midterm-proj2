@@ -20,7 +20,7 @@ include 'header.php';
   <div class="page-header">
     <div>
       <h1>Add New Menu</h1>
-      <p>Fill in the details below to create a new menu</p>
+      <p>New Menu for the Patatas Corner</p>
     </div>
   </div>
 

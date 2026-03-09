@@ -1,7 +1,4 @@
 <?php
-// header.php — include at the top of every page
-// Usage: include 'header.php'; (optionally set $active_nav before including)
-// $active_nav options: 'menus', 'products', 'menuproducts'
 $active_nav = $active_nav ?? '';
 ?>
 <!DOCTYPE html>

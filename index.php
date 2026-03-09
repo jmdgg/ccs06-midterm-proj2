@@ -14,7 +14,7 @@ include 'header.php';
   <div class="page-header">
     <div>
       <h1>Menus</h1>
-      <p>Manage your restaurant's menu listings</p>
+      <p>Patatas corner menu listing</p>
     </div>
     <a href="add_new.php" class="btn btn-primary"><i class="fa-solid fa-plus"></i> Add New Menu</a>
   </div>
